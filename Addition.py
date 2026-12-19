@@ -1,6 +1,5 @@
-No1=10
-No2=11
+no1 = 10
+no2 = 20
 
-Ans=No1+No2
-
-print(Ans)
+ans = no1 + no2
+print("Addition =",ans)
